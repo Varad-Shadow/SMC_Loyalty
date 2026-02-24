@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resources Smart Card</title>
+    <meta name="description"
+        content="Resources Smart Card - The ultimate shopping experience in Sangli. Connect with local customers, earn rewards, and grow your business with SMC Loyalty.">
+    <meta name="keywords" content="Sangli, Shopping, Loyalty Card, SMC Network, Business Growth, Smart Card, Discounts">
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Italiana&family=Manrope:wght@300;400;600;800&family=Gotu&family=Mukta:wght@300;400;600;800&display=swap"
+        rel="stylesheet">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
+</head>
+
+<body data-lang="en">
+
+    <canvas id="webgl"></canvas>
+
+    <nav>
+        <div class="logo">
+            <span data-key="logo_main">SMC LOYALTY</span>
+            <span data-key="logo_sub" style="font-size:0.5em; display:block; line-height:1;">THE ULTIMATE SHOPPING
+                EXPERIENCE</span>
+        </div>
+
+        <div class="menu-toggle" id="mobile-menu-btn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <div class="nav-links" id="nav-links">
+            <a href="#rewards" data-key="nav_about">About Us</a>
+            <a href="#security" data-key="nav_services">Services</a>
+            <a href="#apply" data-key="nav_contact">Contact</a>
+            <button class="nav-btn" data-key="nav_login">Merchant Login</button>
+
+            <div class="lang-switch">
+                <button class="lang-btn active" onclick="switchLanguage('en')">EN</button>
+                <span class="sep">|</span>
+                <button class="lang-btn" onclick="switchLanguage('mr')">मराठी</button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="section" id="hero">
+            <div class="hero-content">
+                <span class="pill-badge" data-key="hero_badge">The Digital Mantra for Business Growth!</span>
+                <h1 data-key="hero_title">They Won't Just Come,<br><span class="accent-text">They'll Be Drawn In.</span>
+                </h1>
+                <p data-key="hero_desc">Revolutionize how Sangli shops. Connect with over 100,000+ local customers and
+                    bring them back to your store automatically. A unified loyalty and marketing platform backed by
+                    <strong>SMC Cable Network</strong>.
+                </p>
+                <div class="cta-row">
+                    <button class="primary-btn" data-key="btn_register">Register Business</button>
+                    <button class="text-btn" data-key="btn_get_card">Get Smart Card &rarr;</button>
+                </div>
+                <div class="scroll-indicator">
+                    <div class="mouse-icon"></div>
+                    <span data-key="scroll_text">Scroll to Grow</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section right-align" id="rewards">
+            <div class="content-box">
+                <h2 data-key="about_title">26 Years of Trust</h2>
+                <p class="intro-text" data-key="about_intro"><strong>Resources (SMC Media Communication)</strong> is
+                    Sangli's leading Event Management company. We noticed local businesses were losing customers to
+                    online giants. Our solution? The <strong>Resources Smart Card</strong>.</p>
+
+                <hr class="divider">
+
+                <h3 data-key="prob_title">The Problem</h3>
+                <ul class="feature-list">
+                    <li data-key="prob_1">Losing sales to Online Shopping & Malls.</li>
+                    <li data-key="prob_2">Paper ads are expensive with zero tracking.</li>
+                    <li data-key="prob_3">No digital database of your own customers.</li>
+                </ul>
+
+                <h3 data-key="sol_title">Our Solution</h3>
+                <ul class="feature-list">
+                    <li data-key="sol_1"><strong>Digital Intelligence:</strong> Track habits & suggest offers.</li>
+                    <li data-key="sol_2"><strong>Guaranteed Reach:</strong> Direct marketing to cable subscribers.</li>
+                    <li data-key="sol_3"><strong>Retention:</strong> A loyalty program that pulls customers back.</li>
+                </ul>
+                
+                <hr class="divider">
+
+                <div class="stat-row">
+                    <div class="stat">
+                        <h3 data-key="stat_1_num">26+</h3>
+                        <small data-key="stat_1_lbl">Years Exp.</small>
+                    </div>
+                    <div class="stat">
+                        <h3 data-key="stat_2_num">1L+</h3>
+                        <small data-key="stat_2_lbl">Reach</small>
+                    </div>
+                    <div class="stat">
+                        <h3>HD</h3>
+                        <small data-key="stat_3_lbl">SMC Network</small>
+                    </div>
+                </div>
+
+                <hr class="divider">
+                
+                <div class="contact-grid" style="margin-top: 1rem; margin-bottom: 0;">
+                    <div class="contact-item" style="padding: 0.5rem;">
+                        <h3 data-key="contact_visit">📍 Visit Us</h3>
+                        <p data-key="contact_addr">Dharmaratna Complex,<br>Patel Chowk, Sangli.</p>
+                    </div>
+                    <div class="contact-item" style="padding: 0.5rem;">
+                        <h3 data-key="contact_call">📞 Call Us</h3>
+                        <p><strong>Rajesh Shah:</strong> +91 9823013770</p>
+                        <p><strong>Office:</strong> 0233-2622080</p>
+                    </div>
+                    <div class="contact-item" style="padding: 0.5rem;">
+                        <h3 data-key="contact_online">🌐 Connect Online</h3>
+                        <p>sanglicableadd@gmail.com</p>
+                        <p>www.sanglicableadd.com</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section left-align" id="security">
+            <div class="content-box wide-box">
+                <h2 data-key="eco_title" style="margin-bottom: 0.5rem;">The Ecosystem</h2>
+                <p data-key="eco_desc" style="margin-bottom: 2rem;">A complete 360-degree advertising and loyalty solution.</p>
+                
+                <div class="grid-2-col">
+                    <div class="col">
+                        <h3 data-key="merch_title">For Merchants</h3>
+                        <ul class="check-list">
+                            <li data-key="merch_1"><strong>Smart Database:</strong> Build a permanent customer list via QR.</li>
+                            <li data-key="merch_2"><strong>Custom Loyalty:</strong> Set points for 1st vs Repeat visits.</li>
+                            <li data-key="merch_3"><strong>Targeted Vouchers:</strong> Create "Flash Sales" & "Happy Hours".</li>
+                            <li data-key="merch_4"><strong>Automated Wishes:</strong> Birthday & Anniversary points sent automatically.</li>
+                        </ul>
+                    </div>
+                    <div class="col">
+                        <h3 data-key="cust_title">For Customers</h3>
+                        <ul class="check-list">
+                            <li data-key="cust_1"><strong>Double Rewards:</strong> Earn Shop points + 'Resources' bonus points.</li>
+                            <li data-key="cust_2"><strong>Smart Savings:</strong> Access "Hot Deals" unavailable to others.</li>
+                            <li data-key="cust_3"><strong>Shopping Intelligence:</strong> Get reminders for what you need.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="highlight-box" data-key="how_it_works">
+                    <strong>How It Works:</strong> Discover via TV/App &rarr; Visit Store &rarr; Scan QR &rarr; Earn
+                    Points &rarr; Get notified to return.
+                </div>
+
+                <hr class="divider">
+                
+                <h3 data-key="join_title">Join a 26-Year Legacy</h3>
+                <p data-key="join_price" style="margin-bottom: 1.5rem;"><strong>Pricing / Membership:</strong><br>Merchants: Dashboard + QR Standee + TV Ad Slot + SMS.<br>Customers: Smart Card + App + Welcome Points.</p>
+                <button class="primary-btn" data-key="btn_register_store">Register Your Store</button>
+            </div>
+        </section>
+
+        <section class="section center-align" id="apply">
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p data-key="footer_copy">&copy; 2026 Resources | SMC Media Communication. Presented by SMC Cable Network
+                (HD).</p>
+            <div class="footer-links">
+                <a href="#" data-key="footer_privacy">Privacy Policy</a>
+                <a href="#" data-key="footer_terms">Terms</a>
+                <a href="#" data-key="nav_login">Merchant Login</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
